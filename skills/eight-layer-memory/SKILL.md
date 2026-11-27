@@ -1,12 +1,12 @@
 ---
 name: eight-layer-memory
-displayName: 6 层记忆体系 · 跨通道记忆 SKILL
-version: 1.1.0
-status: v1.1 正式版（合成基准 + 生产脚本回填）
-description: "6 层记忆体系：跨通道+时间近度+跨层融合的 LLM 行为模板。触发词：6 层/记忆/检索/知识库/tacit/shared-knowledge/跨通道/跨层融合/unified-memory-search。写→存→检→活→化。"
+displayName: MnemoCraft · 记忆工坊 · 跨通道记忆 SKILL
+version: 1.2.0
+status: v1.2 正式版（品牌口径修订：MnemoCraft · 记忆工坊）
+description: "MnemoCraft 记忆工坊——个人 AI 助手的持久记忆编排框架：跨通道+时间近度+跨层融合的 LLM 行为模板。触发词：记忆工坊/MnemoCraft/6 层/记忆/检索/知识库/tacit/shared-knowledge/跨通道/跨层融合/unified-memory-search。写→存→检→活→化。"
 ---
 
-# 6 层记忆体系 · 跨通道记忆 SKILL
+# MnemoCraft · 记忆工坊——个人 AI 助手的持久记忆编排框架
 
 > **工作约定**
 > 这块 SKILL 是"6 层体系"的**行为模板**，**不是脱胎换骨**——
@@ -20,7 +20,7 @@ description: "6 层记忆体系：跨通道+时间近度+跨层融合的 LLM 行
 
 - 工作约定：按 5 步法工作流，不脱胎换骨，不改 6 层本身的算法和脚本。
 
-- 口径声明：本文档与 assets/8-layer-spec.md、两级 README、INSTALL.md 为同一「6 层存储 + 2 层引用」口径；v1.0 起未落地的机制一律写入文末 Roadmap，正文不写纸面功能。生产实证描述均已脱敏（不含任何真实 cron ID / 账号 ID / 人名 / 机构名 / 机器路径）。
+- 口径声明：展示名 **MnemoCraft · 记忆工坊**，口径句「MnemoCraft 记忆工坊——个人 AI 助手的持久记忆编排框架」（英文口径：MnemoCraft — Persistent Memory Orchestration for Personal AI Assistants）。本文档与 assets/8-layer-spec.md、两级 README、INSTALL.md 为同一品牌口径，架构精确定义以本文件「架构总览」表（L0–L9）为唯一出处；底座为 OpenClaw 原生记忆机制，本仓为外挂增强层（L4 物化 / L6 捕捉 / L8 沉淀纪律 / L9 融合检索 + 行为纪律与模板）。对外文案不以层计数作为卖点/主标语。v1.0 起未落地的机制一律写入文末 Roadmap，正文不写纸面功能。生产实证描述均已脱敏（不含任何真实 cron ID / 账号 ID / 人名 / 机构名 / 机器路径）。
 ## 适用 / 不适用
 
 ### ✅ 适用
@@ -249,7 +249,7 @@ score = semantic_similarity × channel_weight × time_decay × type_boost
 ---
 
 _文档版本：v1.0.0（2026-11-16 合成）_
-_编制：Six-Layer Memory Skill Contributors（MIT License）_
+_编制：MnemoCraft Contributors（MIT License）_
 _方法论：5 步法工作流（写 → 存 → 检 → 活 → 化）_
 _合成依据：v0.2.0 文档骨架 × 2026-11-16「本地运行 vs 开源版」一致性审计逐项核验（见变更记录）_
 _安装方法：见 `INSTALL.md` 或 GitHub `zqdwinding-create/qd-memory-skill`_

@@ -3,6 +3,17 @@
 所有显著变更记录于此。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [v1.2.0] - 2026-11-27
+
+品牌口径修订：MnemoCraft · 记忆工坊；宿主绑定口径贯彻。
+
+### Changed
+
+- 展示名定稿 **MnemoCraft · 记忆工坊**，口径句「MnemoCraft 记忆工坊——个人 AI 助手的持久记忆编排框架」（英文口径：MnemoCraft — Persistent Memory Orchestration for Personal AI Assistants）；README 首屏、论文标题页与摘要首句、SKILL.md frontmatter 与品牌口径行、GitHub About、social preview 全部换新
+- **对外文案不再以「6 层存储」等层计数作为卖点/主标语**；架构精确定义以 SKILL.md「架构总览」表（L0–L9）为唯一出处，表内容不变；层号 L 编号保留以兼容历史文档与脚本
+- **宿主绑定口径贯彻**：底座为 OpenClaw 原生记忆机制，本仓为外挂增强层（L4 物化 / L6 捕捉 / L8 沉淀纪律 / L9 融合检索 + 行为纪律与模板）——README 首屏与架构章节、论文文末口径行、SKILL.md 口径声明同步声明
+- 仓库 slug 保持 `qd-memory-skill` 不变（避免外链失效）；安装目录名 `eight-layer-memory` 不变（对账工具与既有安装不受影响）
+
 ## [v1.1.0] - 2026-11-16
 
 生产脚本回填版（Phase3）+ 防漂移机制（Phase4）。
